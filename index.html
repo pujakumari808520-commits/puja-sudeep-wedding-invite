@@ -1,0 +1,256 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Puja ❤️ Sudeep | Wedding Invitation</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    background:#fff8e7;
+    color:#5a2a2a;
+}
+
+.hero{
+    padding:60px 20px;
+}
+
+.monogram{
+    width:250px;
+    max-width:80%;
+}
+
+h1{
+    font-size:3rem;
+    color:#8a1840;
+}
+
+.section{
+    padding:50px 20px;
+}
+
+.card{
+    background:white;
+    margin:20px auto;
+    max-width:800px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 2px 15px rgba(0,0,0,0.1);
+}
+
+img{
+    max-width:100%;
+    border-radius:15px;
+}
+
+.countdown{
+    background:#8a1840;
+    color:white;
+    padding:50px;
+}
+
+.footer{
+    background:#222;
+    color:white;
+    padding:30px;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+
+<img src="monogram.png" class="monogram" alt="PS Monogram">
+
+<h1>Puja ❤️ Sudeep</h1>
+
+<p><strong>27 January 2027</strong></p>
+
+<p>Varanasi, Uttar Pradesh</p>
+
+</div>
+
+<div class="section">
+
+<div class="card">
+<h2>Wedding Invitation</h2>
+
+<p>
+Mrs. Savitri Devi & Mr. Anil Kumar
+cordially invite you to celebrate the wedding of their beloved daughter
+<strong>Puja</strong>
+with
+<strong>Sudeep Kumar</strong>.
+</p>
+</div>
+
+</div>
+
+<div class="section">
+
+<div class="card">
+
+<h2>Our Beginning</h2>
+
+<img src="ring-ceremony.jpg" alt="Engagement">
+
+<p>
+Every beautiful journey begins with a promise.
+We invite you to join us as we celebrate our union.
+</p>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<div class="card">
+
+<h2>In the Heart of Kashi</h2>
+
+<img src="hero-temple.jpg" alt="Temple">
+
+<p>
+Where the holy Ganga flows and temple bells echo through the city,
+we begin our forever journey.
+</p>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Wedding Events</h2>
+
+<div class="card">
+🌼 Haldi<br>
+25 January 2027<br>
+4 PM onwards
+</div>
+
+<div class="card">
+🌿 Mehendi<br>
+26 January 2027<br>
+4 PM onwards
+</div>
+
+<div class="card">
+🎵 Sangeet<br>
+26 January 2027<br>
+6 PM onwards
+</div>
+
+<div class="card">
+💍 Wedding Ceremony<br>
+27 January 2027<br>
+7 PM onwards
+</div>
+
+</div>
+
+<div class="section">
+
+<div class="card">
+
+<h2>Venue</h2>
+
+<p>
+New St John's Colony,<br>
+Kanchan Vihar Colony,<br>
+Manduwadih,<br>
+Manrauli,<br>
+Varanasi, Uttar Pradesh 221108
+</p>
+
+<a href="https://share.google/sGqRCmxpxkm9QVRpJ" target="_blank">
+View Location
+</a>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<div class="card">
+
+<h2>RSVP</h2>
+
+<p>
+Awaiting your gracious presence.
+</p>
+
+<p>
+📞 8085203076
+</p>
+
+<p>
+With Love & Warm Regards<br>
+Mr. Anil Kumar & Family
+</p>
+
+</div>
+
+</div>
+
+<div class="countdown">
+
+<h2>Countdown to Wedding</h2>
+
+<h1 id="timer">Loading...</h1>
+
+</div>
+
+<div class="footer">
+
+<h3>Puja ❤️ Sudeep</h3>
+
+<p>॥ हर हर महादेव ॥</p>
+
+</div>
+
+<script>
+
+const targetDate =
+new Date("January 27, 2027 19:00:00").getTime();
+
+setInterval(() => {
+
+const now = new Date().getTime();
+
+const distance = targetDate - now;
+
+const days =
+Math.floor(distance / (1000*60*60*24));
+
+const hours =
+Math.floor((distance % (1000*60*60*24))
+/ (1000*60*60));
+
+const minutes =
+Math.floor((distance % (1000*60*60))
+/ (1000*60));
+
+const seconds =
+Math.floor((distance % (1000*60))
+/ 1000);
+
+document.getElementById("timer").innerHTML =
+days + " Days " +
+hours + " Hrs " +
+minutes + " Min " +
+seconds + " Sec";
+
+},1000);
+
+</script>
+
+</body>
+</html>
